@@ -1,3 +1,17 @@
+## 1.1.3 - 2026-11-18
+
+* 修正 README 截图链接为包内实际路径 `packages/ddlog/example/assets/images/`。
+
+## 1.1.2 - 2026-11-18
+
+* 修正 `homepage` / `repository` 指向的 GitHub 地址，改为 monorepo 中的包路径。
+* 修正 README 截图链接，改为仓库内实际存在的图片。
+
+## 1.1.1 - 2026-11-17
+
+* 提升最低运行环境到 Dart 3.11 / Flutter 3.41，跟随 Flutter 3.41.9 验证。
+* 更新 README 中的示例输出与依赖版本。
+
 ## 1.1.0
 
 * Include file name in caller info output (`Class.method file.dart:line`).
